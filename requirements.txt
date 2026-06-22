@@ -1,0 +1,7 @@
+opencv-python
+numpy
+psutil
+tflite-runtime
+
+# Optional fallback if tflite-runtime is unavailable in your environment:
+# tensorflow

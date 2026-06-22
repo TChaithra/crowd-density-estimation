@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Generated outputs
+alerts/
+output/
+outputs/
+*.log
+*.mp4
+*.avi
+*.mov
+*.mkv
+
